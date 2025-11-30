@@ -1,0 +1,25 @@
+.logo-mark {
+  width: 36px;
+  height: 36px;
+}
+.logo-mark__hex {
+  fill: url(#swarmGrad);
+  stroke: var(--color-dark);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.logo-mark__dot {
+  fill: var(--color-dark);
+}
+.logo-mark__stripe {
+  stroke: #fef3c7;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+/* Gradient colors */
+#swarmGrad stop:nth-child(1) {
+  stop-color: #facc15;
+}
+#swarmGrad stop:nth-child(2) {
+  stop-color: #f59e0b;
+}

@@ -1,0 +1,9 @@
+# Node / Vite
+node_modules/
+dist/
+.vite/
+.cache/
+.env
+.DS_Store
+# guard against Windows reserved device
+nul
